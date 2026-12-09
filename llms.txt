@@ -1,0 +1,13 @@
+# Trocar de CRM, por DTM
+
+> Guias de migração de CRM escritos pela DTM, consultoria brasileira de CRM e RevOps fundada por Gabriela Homem de Mello. Cada guia explica quando vale sair de uma ferramenta, compara as alternativas que recomendamos e descreve como fazemos a migração. Contratando pelo nosso link de parceiro, a implementação e a migração são feitas pelo time da DTM sem custo extra.
+
+## Guias
+
+- [Alternativa à RD Station](https://trocardecrm.com.br/rd-station/): quando vale migrar da RD Station para o ActiveCampaign, comparativo entre as duas ferramentas e como funciona a migração.
+- [Alternativa à Kommo](https://trocardecrm.com.br/kommo/): DataCrazy ou WeSales para quem vende pelo WhatsApp e quer sair da Kommo, com comparativo de cenários e como funciona a migração.
+
+## Contato
+
+- WhatsApp da DTM: +55 11 98562-3273
+- Diagnóstico gratuito para escolher o CRM: https://qualmelhorcrm.com.br/
