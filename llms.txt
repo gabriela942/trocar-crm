@@ -4,6 +4,7 @@
 
 ## Guias
 
+- [Como trocar de CRM](https://trocardecrm.com.br/): página principal com os sinais de que é hora de trocar de CRM, como fazemos a migração e links para cada guia.
 - [Alternativa à RD Station](https://trocardecrm.com.br/rd-station/): quando vale migrar da RD Station para o ActiveCampaign, comparativo entre as duas ferramentas e como funciona a migração.
 - [Alternativa à Kommo](https://trocardecrm.com.br/kommo/): DataCrazy ou WeSales para quem vende pelo WhatsApp e quer sair da Kommo, com comparativo de cenários e como funciona a migração.
 

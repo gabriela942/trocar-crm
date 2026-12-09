@@ -1,6 +1,6 @@
 # trocar-crm
 
-- `/` Home (em construção, por enquanto lista os guias)
+- `/` é a home "Trocar de CRM" com links para os guias
 - `/rd-station/` abre a landing page de migração da RD Station para o ActiveCampaign
 - `/kommo/` abre a landing page de alternativa à Kommo (DataCrazy ou WeSales)
 
