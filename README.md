@@ -1,7 +1,8 @@
 # trocar-crm
 
 - `/` redireciona para https://qualmelhorcrm.com.br/
-- `/rd-sation/` abre a landing page de migração da RD Station para o ActiveCampaign
+- `/rd-station/` abre a landing page de migração da RD Station para o ActiveCampaign
+- `/kommo/` abre a landing page de alternativa à Kommo (DataCrazy ou WeSales)
 
 Páginas estáticas, sem dependências além do Google Fonts.
 
