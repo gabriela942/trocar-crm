@@ -486,8 +486,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 // Busca pelo CRM atual: abre o guia quando existe; senão registra e leva ao WhatsApp
 (function(){
-  // Cole aqui a URL do webhook (n8n ou LeadConnector) para salvar as buscas. Vazio = só envia ao GTM.
-  var WEBHOOK_URL = '';
+  // Cada busca fica salva na tabela trocar_crm_buscas do Supabase (projeto "n8n teste").
+  // A chave abaixo é pública e só permite inserir buscas, não ler.
+  var SUPABASE_URL = 'https://tlekktinsakfsqvsfwiv.supabase.co/rest/v1/trocar_crm_buscas';
+  var SUPABASE_KEY = 'sb_publishable_7FkGIIurQGnPrCRtEdcpQw_qhLbDYgz';
   var GUIAS = [
     {re:/\b(rd|rdstation|rd station|resultados digitais)\b/i, url:'rd-station/'},
     {re:/\b(kommo|amo ?crm)\b/i, url:'kommo/'}
@@ -495,13 +497,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   var form=document.getElementById('finder'), input=document.getElementById('crm-atual'), err=document.getElementById('finder-err');
   if(!form) return;
   function salvar(crm, destino){
-    var dados={crm_atual:crm, destino:destino, pagina:location.href, data:new Date().toISOString()};
     try{ window.dataLayer=window.dataLayer||[]; window.dataLayer.push({event:'busca_crm_atual', crm_atual:crm, destino:destino}); }catch(e){}
-    if(!WEBHOOK_URL) return;
     try{
-      var body=JSON.stringify(dados);
-      if(navigator.sendBeacon){ navigator.sendBeacon(WEBHOOK_URL, new Blob([body],{type:'text/plain'})); }
-      else { fetch(WEBHOOK_URL,{method:'POST',body:body,keepalive:true,mode:'no-cors'}); }
+      fetch(SUPABASE_URL,{method:'POST',keepalive:true,
+        headers:{'apikey':SUPABASE_KEY,'Authorization':'Bearer '+SUPABASE_KEY,'Content-Type':'application/json','Prefer':'return=minimal'},
+        body:JSON.stringify({crm_atual:crm.slice(0,120), destino:destino, pagina:location.href.slice(0,500)})});
     }catch(e){}
   }
   form.addEventListener('submit',function(ev){
